@@ -1,4 +1,4 @@
-import { AppState, Member, AttendanceRecord } from './types';
+import { AppState, Member, AttendanceRecord } from '../types';
 
 const STORAGE_KEY = 'rehoboth_sunday_school_data';
 

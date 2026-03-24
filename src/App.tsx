@@ -191,12 +191,19 @@ export default function App() {
     <div className="flex h-screen bg-white text-slate-900 font-sans overflow-hidden">
       {/* Sidebar */}
       <aside className="w-72 bg-blue-50 border-r border-blue-100 flex flex-col p-6 hidden md:flex">
-        <div className="mb-10">
-          <h1 className="text-xl font-bold text-blue-700 flex items-center gap-2">
-            <CheckCircle2 className="text-blue-700" />
-            <span>RCCG Rehoboth</span>
-          </h1>
-          <p className="text-xs text-blue-400 font-medium mt-1 uppercase tracking-widest">Sunday School Dept</p>
+        <div className="mb-10 flex items-center gap-3">
+          <img 
+            src="https://raw.githubusercontent.com/YomiFocus/RCCG-REHOBOTH/1f54cf662ed9be624c6011f2ae04b06fb4a7fbb8/RCCG%20LOGO.jfif" 
+            alt="RCCG Logo" 
+            className="w-10 h-10 object-contain rounded-lg"
+            referrerPolicy="no-referrer"
+          />
+          <div>
+            <h1 className="text-xl font-bold text-blue-700 leading-tight">
+              RCCG Rehoboth
+            </h1>
+            <p className="text-[10px] text-blue-400 font-bold uppercase tracking-widest">Sunday School Dept</p>
+          </div>
         </div>
 
         <nav className="flex-1 space-y-2">
@@ -252,9 +259,19 @@ export default function App() {
       <main className="flex-1 flex flex-col overflow-hidden">
         {/* Header */}
         <header className="h-20 bg-white border-bottom border-slate-200 flex items-center justify-between px-8 shrink-0">
-          <h2 className="text-xl font-bold capitalize">
-            {activeTab === 'dashboard' ? 'Overview' : activeTab}
-          </h2>
+          <div className="flex items-center gap-3">
+            {activeTab === 'dashboard' && (
+              <img 
+                src="https://raw.githubusercontent.com/YomiFocus/RCCG-REHOBOTH/1f54cf662ed9be624c6011f2ae04b06fb4a7fbb8/RCCG%20LOGO.jfif" 
+                alt="RCCG Logo" 
+                className="w-10 h-10 object-contain"
+                referrerPolicy="no-referrer"
+              />
+            )}
+            <h2 className="text-xl font-bold capitalize">
+              {activeTab === 'dashboard' ? 'Overview' : activeTab}
+            </h2>
+          </div>
           
           <div className="flex items-center gap-4">
             <div className="relative hidden sm:block">
